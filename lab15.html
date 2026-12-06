@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; font-size: 1rem; }
+    header { background: #173b67; color: white; padding: 2vh 4vw; }
+    nav { background: #e7edf5; padding: 1rem 4vw; }
+    nav a { margin-right: 1.2rem; }
+    .layout { display: flex; gap: 2vw; padding: 2vw 4vw; }
+    .news { flex: 3; }
+    aside { flex: 1; background: #f1f3f5; padding: 1rem; }
+    article { border-bottom: 1px solid #ccc; padding: 1rem 0; }
+    h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+    @media (max-width: 700px) {
+      .layout { flex-direction: column; padding: 4vw; }
+      nav a { display: inline-block; margin: 5px 10px 5px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Campus News</h1><p>News and updates for students</p></header>
+  <nav><a href="#campus">Campus</a><a href="#technology">Technology</a><a href="#sports">Sports</a></nav>
+  <div class="layout">
+    <main class="news">
+      <article id="campus"><h2>Campus Activities</h2><p>Students are preparing for upcoming cultural and technical events.</p></article>
+      <article id="technology"><h2>Technology Update</h2><p>New tools are making web development easier to learn and practice.</p></article>
+      <article id="sports"><h2>Sports Corner</h2><p>College teams are getting ready for inter-university competitions.</p></article>
+    </main>
+    <aside><h2>Quick Update</h2><p>Check the student portal for notices and schedules.</p></aside>
+  </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f2f5f9; color: #222; }
+    header { background: #173b67; color: white; padding: 20px; }
+    nav { background: #24558b; padding: 12px; }
+    nav a { color: white; margin-right: 18px; text-decoration: none; }
+    main { padding: 20px; }
+    section { background: white; padding: 18px; margin-bottom: 18px; border-radius: 8px; }
+    button { background: #24558b; color: white; padding: 9px 16px; border: 0; cursor: pointer; }
+    input { padding: 8px; margin: 6px 0; }
+    #message { color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header><h1>Student Portal</h1><p>Chitkara University</p></header>
+  <nav><a href="#dashboard">Dashboard</a><a href="#notices">Notices</a><a href="#feedback">Feedback</a></nav>
+  <main>
+    <section id="dashboard"><h2>Welcome, Pari!</h2><p>View your student information and useful updates here.</p><button onclick="alert('Dashboard opened')">Open Dashboard</button></section>
+    <section id="notices"><h2>Latest Notices</h2><ul><li>Web Technology practical work is in progress.</li><li>Check your timetable regularly.</li></ul></section>
+    <section id="feedback">
+      <h2>Send Feedback</h2>
+      <form onsubmit="showMessage(event)">
+        <label for="feedbackText">Your message:</label><br>
+        <input id="feedbackText" type="text" required placeholder="Enter feedback">
+        <button type="submit">Send</button>
+      </form>
+      <p id="message" aria-live="polite"></p>
+    </section>
+  </main>
+  <script>
+    function showMessage(event) {
+      event.preventDefault();
+      document.getElementById("message").textContent = "Thank you for your feedback!";
+    }
+  </script>
+</body>
+</html>
