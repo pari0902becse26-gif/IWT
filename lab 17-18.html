@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Student Portal</title>
+</head>
+<body>
+    <center>
+        <h1>MY COLLEGE STUDENT PORTAL</h1>
+        <p>Learn Today, Lead Tomorrow!</p>
+    </center>
+    <hr>
+    <nav>
+        <center>
+            <a href="#home">Home</a> |
+            <a href="#profile">Profile</a> |
+            <a href="#academics">Academics</a> |
+            <a href="#feedback">Feedback</a>
+        </center>
+    </nav>
+    <hr>
+    <div id="home">
+        <h2>Welcome, Student!</h2>
+        <img src="students.jpeg" width="260">
+        <p>Welcome to your college portal. Explore academic details and student services easily.</p>
+        <button onclick="alert('Latest announcements opened!')">View Announcements</button>
+    </div>
+    <hr>
+    <div id="profile">
+        <h2>My Profile</h2>
+        <p>Name: Pari Oberoi</p>
+        <p>Roll Number: 2610990902</p>
+        <p>Course: Computer Science Engineering</p>
+        <button onclick="alert('Profile opened!')">View Profile</button>
+    </div>
+    <hr>
+    <div id="academics">
+        <h2>Academic Information</h2>
+        <table border="1" cellpadding="6">
+            <tr><th>Subject</th><th>Status</th></tr>
+            <tr><td>Programming in C</td><td>Ongoing</td></tr>
+            <tr><td>Mathematics</td><td>Ongoing</td></tr>
+        </table>
+    </div>
+    <hr>
+    <div id="feedback">
+        <h2>Share Your Feedback</h2>
+        <form onsubmit="document.getElementById('msg').textContent='Thank you! Feedback submitted successfully.'; return false;">
+            <input type="text" placeholder="Enter your name" required>
+            <br><br>
+            <select required>
+                <option value="">Select Rating</option>
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+            </select>
+            <br><br>
+            <textarea placeholder="Write your suggestions" required></textarea>
+            <br><br>
+            <button type="submit">Submit Feedback</button>
+            <button type="reset">Clear Form</button>
+        </form>
+        <p id="msg"></p>
+    </div>
+    <hr>
+    <center>
+        <p><i>Name: Pari Oberoi</i></p>
+        <p><i>Roll Number: 2610990902</i></p>
+    </center>
+</body>
+</html>

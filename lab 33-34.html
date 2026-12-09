@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Effects</title>
+<style>
+.card {
+  width: 220px; padding: 20px;
+  background: lightblue; text-align: center;
+  transition: transform 0.4s;
+}
+.card:hover { transform: scale(1.08) rotate(2deg); }
+button { padding: 10px; transition: background 0.3s; }
+button:hover { background: orange; }
+.circle {
+  width: 45px; height: 45px; border-radius: 50%;
+  background: tomato; animation: move 2s infinite alternate;
+}
+@keyframes move {
+  from { transform: translateX(0); }
+  to { transform: translateX(150px); }
+}
+</style>
+</head>
+<body>
+<h1>CSS Animation Demo</h1>
+<div class="card"><h2>Welcome</h2><p>Move the pointer over me.</p></div>
+<br><button>Explore</button><br><br>
+<div class="circle"></div>
+</body>
+</html>

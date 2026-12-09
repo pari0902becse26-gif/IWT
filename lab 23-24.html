@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial, sans-serif;
+            margin: 15px;
+            color: darkslategray;
+        }
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+        p {
+            font-size: 17px;
+            line-height: 1.5;
+            margin: 10px 0;
+        }
+        .info {
+            background-color: lightblue;
+            padding: 10px;
+        }
+        #student {
+            color: darkgreen;
+            text-align: center;
+        }
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 6px;
+        }
+        h2, h3 {
+            color: darkred;
+        }
+        .highlight {
+            color: purple;
+        }
+        #student-name {
+            color: darkorange;
+        }
+        .profile p {
+            font-style: italic;
+        }
+        footer {
+            background-color: lightgray;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Student Profile</h1>
+        <p style="text-align: center;">Welcome to my personal profile webpage.</p>
+    </header>
+    <hr>
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#education">Education</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+    <hr>
+    <main>
+        <section id="about" class="profile">
+            <h2>About Me</h2>
+            <h3 id="student-name">Pari Oberoi</h3>
+            <p id="student">I am a Computer Science student who enjoys learning new technologies.</p>
+            <p class="info">I believe in hard work, creativity and continuous learning.</p>
+        </section>
+        <hr>
+        <section id="education">
+            <h2>Educational Details</h2>
+            <p><b>Name:</b> Pari Oberoi</p>
+            <p><b>Roll Number:</b> 2610990902</p>
+            <p><b>Course:</b> Computer Science and Engineering</p>
+            <p><b>Interest:</b> Programming and Web Development</p>
+        </section>
+        <hr>
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Programming</li>
+                <li>Communication</li>
+            </ul>
+            <p class="info">I am always interested in improving my technical skills.</p>
+        </section>
+        <hr>
+        <section id="contact">
+            <h2>Contact Details</h2>
+            <form>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" placeholder="Enter your name"><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" placeholder="Enter your email"><br><br>
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+        <hr>
+        <section>
+            <h2>CSS Selector Examples</h2>
+            <p>Element selector applies style to HTML tags.</p>
+            <p class="highlight">Class selector applies style using a class name.</p>
+            <p id="student">ID selector applies style using a unique ID.</p>
+            <p class="info">Attribute selector targets elements using their attributes.</p>
+            <p class="highlight">Combined selector can apply styles to multiple elements.</p>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p><i>Name: Pari Oberoi</i></p>
+        <p><i>Roll Number: 2610990902</i></p>
+    </footer>
+</body>
+</html>

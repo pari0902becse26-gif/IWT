@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive News</title>
+<style>
+body { font-family: Arial; margin: 2%; }
+header { background: navy; color: white; padding: 2vw; }
+.container { display: flex; gap: 2%; }
+article { background: lightblue; padding: 2%; width: 70%; }
+aside { background: lightgray; padding: 2%; width: 30%; }
+@media (max-width: 600px) {
+  .container { flex-direction: column; }
+  article, aside { width: auto; }
+  header { font-size: 5vw; }
+}
+</style>
+</head>
+<body>
+<header><h1>Campus News Portal</h1></header>
+<div class="container">
+  <article><h2>Latest News</h2><p>College events and updates.</p></article>
+  <aside><h3>Quick Links</h3><p>Notices | Events</p></aside>
+</div>
+</body>
+</html>

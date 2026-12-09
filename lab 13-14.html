@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <header>
+        <center>
+            <h1>STUDENT REGISTRATION PORTAL</h1>
+            <p><i>Register Today, Build Your Future Tomorrow!</i></p>
+        </center>
+    </header>
+    <hr>
+    <nav>
+        <center>
+            <a href="#registration">Registration Form</a> |
+            <a href="#instructions">Instructions</a>
+        </center>
+    </nav>
+    <hr>
+    <main>
+        <section id="registration">
+            <h2>College Admission Form</h2>
+            <p><b>Welcome to our College Student Registration Portal!</b></p>
+            <p>
+                We are delighted that you have chosen our college for your
+                academic journey. This registration form collects important
+                personal and academic details of students. Please provide
+                accurate information to complete your registration successfully.
+            </p>
+            <p>
+                All required fields must be completed correctly. HTML5
+                validation will help you identify missing or incorrect
+                information before submitting the form.
+            </p>
+            <form onsubmit="alert('Registration submitted successfully!'); return false;">
+                <fieldset>
+                    <legend><b>Personal Information</b></legend>
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name"
+                           pattern="[A-Za-z ]{3,40}"
+                           minlength="3" maxlength="40"
+                           title="Enter 3 to 40 letters only"
+                           required><br><br>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email"
+                           maxlength="50" required><br><br>
+                    <label for="password">Create Password:</label><br>
+                    <input type="password" id="password" name="password"
+                           minlength="8" maxlength="20"
+                           pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,20}"
+                           title="Password must contain uppercase, lowercase and a number"
+                           required><br><br>
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob"
+                           min="1990-01-01" max="2010-12-31"
+                           required><br><br>
+                    <label>Gender:</label><br>
+                    <input type="radio" id="male" name="gender"
+                           value="Male" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender"
+                           value="Female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender"
+                           value="Other">
+                    <label for="other">Other</label>
+                    <br><br>
+                    <label for="address">Address:</label><br>
+                    <textarea id="address" name="address"
+                              rows="3" cols="35"
+                              minlength="10" maxlength="150"
+                              required></textarea>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend><b>Academic Information</b></legend>
+                    <label for="course">Select Course:</label><br>
+                    <select id="course" name="course" required>
+                        <option value="">--Choose Course--</option>
+                        <option value="CSE">Computer Science Engineering</option>
+                        <option value="ECE">Electronics Engineering</option>
+                        <option value="ME">Mechanical Engineering</option>
+                        <option value="CE">Civil Engineering</option>
+                    </select>
+                    <br><br>
+                    <label>Choose Your Interests:</label><br>
+                    <input type="checkbox" id="coding"
+                           name="interest" value="Coding">
+                    <label for="coding">Coding</label><br>
+                    <input type="checkbox" id="sports"
+                           name="interest" value="Sports">
+                    <label for="sports">Sports</label><br>
+                    <input type="checkbox" id="music"
+                           name="interest" value="Music">
+                    <label for="music">Music</label><br>
+                    <input type="checkbox" id="reading"
+                           name="interest" value="Reading">
+                    <label for="reading">Reading</label>
+                    <br><br>
+                    <label for="previous">Previous Qualification:</label><br>
+                    <input type="text" id="previous" name="previous"
+                           minlength="2" maxlength="30"
+                           required>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend><b>Declaration</b></legend>
+                    <input type="checkbox" id="agree"
+                           name="agreement" required>
+                    <label for="agree">
+                        I confirm that the information provided is correct.
+                    </label>
+                </fieldset>
+                <br>
+                <center>
+                    <button type="submit">Submit Registration</button>
+                    <button type="reset">Clear Form</button>
+                </center>
+            </form>
+        </section>
+        <hr>
+        <section id="instructions">
+            <h3>Important Instructions</h3>
+            <ul>
+                <li>Enter your full name using 3 to 40 letters.</li>
+                <li>Provide a valid email address.</li>
+                <li>Create a password with at least 8 characters, including uppercase, lowercase and a number.</li>
+                <li>Select a date of birth between 1990 and 2010.</li>
+                <li>Complete all required fields and tick the declaration before submitting.</li>
+            </ul>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <center>
+            <p><i>Name: Pari Oberoi</i></p>
+            <p><i>Roll Number: 2610990902</i></p>
+        </center>
+    </footer>
+</body>
+</html>

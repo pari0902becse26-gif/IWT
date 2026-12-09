@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Learning Page</title>
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+        h2 {
+            color: darkgreen;
+        }
+        p {
+            font-size: 18px;
+            color: brown;
+            line-height: 1.5;
+        }
+        .highlight {
+            background-color: lightblue;
+            padding: 10px;
+        }
+        #footer {
+            text-align: center;
+            color: darkred;
+        }
+    </style>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Learning CSS</h1>
+        <p style="text-align: center; color: purple;">
+            Explore the world of Cascading Style Sheets
+        </p>
+    </header>
+    <hr>
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#types">Types of CSS</a> |
+        <a href="#selectors">Selectors</a> |
+        <a href="#examples">Examples</a>
+    </nav>
+    <hr>
+    <main>
+        <section id="home">
+            <h2>Introduction to CSS</h2>
+            <p>
+                CSS stands for Cascading Style Sheets.
+                It is used to style HTML webpages by adding
+                colors, fonts, spacing and layouts.
+            </p>
+            <p class="highlight">
+                CSS makes webpages more attractive and readable.
+            </p>
+        </section>
+        <hr>
+        <section id="types">
+            <h2>Types of CSS</h2>
+            <article>
+                <h3>1. Inline CSS</h3>
+                <p style="color: red; font-size: 20px;">
+                    Inline CSS is written inside the style
+                    attribute of an HTML element.
+                </p>
+            </article>
+            <article>
+                <h3>2. Internal CSS</h3>
+                <p>
+                    Internal CSS is written inside the
+                    style tag in the head section.
+                </p>
+            </article>
+            <article>
+                <h3>3. External CSS</h3>
+                <p>
+                    External CSS is written in a separate
+                    .css file and connected using the link tag.
+                </p>
+            </article>
+        </section>
+        <hr>
+        <section id="selectors">
+            <h2>CSS Selectors</h2>
+            <ul>
+                <li>Element Selector - selects HTML elements.</li>
+                <li>Class Selector - selects elements using a class.</li>
+                <li>ID Selector - selects an element using its ID.</li>
+            </ul>
+            <p class="highlight">
+                This paragraph demonstrates the class selector.
+            </p>
+            <blockquote>
+                Good design makes a webpage simple and attractive.
+            </blockquote>
+            <p>
+                CSS uses different units such as
+                <mark>px, %, em and rem</mark>
+                to control sizes and spacing.
+            </p>
+        </section>
+        <hr>
+        <section id="examples">
+            <h2>Basic Text Styling</h2>
+            <p><b>Bold Text</b></p>
+            <p><i>Italic Text</i></p>
+            <p><u>Underlined Text</u></p>
+            <p><del>Deleted Text</del></p>
+            <p><strong>Important Text</strong></p>
+            <p><em>Emphasized Text</em></p>
+        </section>
+    </main>
+    <hr>
+    <footer id="footer">
+        <center>
+            <p><i>Name: Pari Oberoi</i></p>
+            <p><i>Roll Number: 2610990902</i></p>
+        </center>
+    </footer>
+</body>
+</html>

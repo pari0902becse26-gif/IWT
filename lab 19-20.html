@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal</title>
+</head>
+<body>
+    <a href="#main">Skip to Main Content</a>
+    <header>
+        <center>
+            <h1>MY COLLEGE STUDENT PORTAL</h1>
+            <p>Learn Today, Lead Tomorrow!</p>
+            <img src="students.jpeg" width="250"
+                 alt="Students studying together in college">
+        </center>
+    </header>
+    <hr>
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a> |
+        <a href="#profile">Profile</a> |
+        <a href="#academics">Academics</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+    <main id="main" tabindex="-1">
+        <section id="home">
+            <h2>Welcome, Student!</h2>
+            <p>Welcome to your college portal. Explore academic details and student services easily.</p>
+            <button type="button" onclick="alert('Latest announcements opened!')">View Announcements</button>
+        </section>
+        <section id="profile">
+            <h2>My Profile</h2>
+            <p>Name: Pari Oberoi</p>
+            <p>Roll Number: 2610990902</p>
+            <p>Course: Computer Science Engineering</p>
+        </section>
+        <section id="academics">
+            <h2>Academic Information</h2>
+            <table border="1" cellpadding="6">
+                <caption>Academic Details</caption>
+                <tr><th scope="col">Subject</th><th scope="col">Status</th></tr>
+                <tr><td>Programming in C</td><td>Ongoing</td></tr>
+                <tr><td>Mathematics</td><td>Ongoing</td></tr>
+            </table>
+        </section>
+        <section id="feedback">
+            <h2>Share Your Feedback</h2>
+            <form onsubmit="document.getElementById('msg').textContent='Thank you! Feedback submitted successfully.'; return false;">
+                <label for="name">Your Name:</label><br>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+                <label for="rating">Rate Your Experience:</label><br>
+                <select id="rating" name="rating" required>
+                    <option value="">Select Rating</option>
+                    <option>Excellent</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                </select>
+                <br><br>
+                <label for="suggestion">Your Suggestions:</label><br>
+                <textarea id="suggestion" name="suggestion" required></textarea>
+                <br><br>
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+            </form>
+            <p id="msg" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+    <footer>
+        <center>
+            <p><i>Name: Pari Oberoi</i></p>
+            <p><i>Roll Number: 2610990902</i></p>
+        </center>
+    </footer>
+</body>
+</html>

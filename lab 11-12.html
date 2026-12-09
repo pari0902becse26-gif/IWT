@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <header>
+        <center>
+            <h1>STUDENT REGISTRATION PORTAL</h1>
+            <p><i>Register Today, Build Your Future Tomorrow!</i></p>
+        </center>
+    </header>
+    <hr>
+    <nav>
+        <center>
+            <a href="#registration">Registration Form</a> |
+            <a href="#instructions">Instructions</a>
+        </center>
+    </nav>
+    <hr>
+    <main>
+        <section id="registration">
+            <h2>Admission Form</h2>
+            <p>
+                We are delighted that you have chosen our college for your
+                academic journey. This registration form is designed to
+                collect important personal and academic details of students.
+                Please provide accurate information in each section to
+                complete your registration process successfully.
+            </p>
+            <p>
+                Make sure you read all the instructions carefully before
+                filling out the form. All required details should be entered
+                correctly before submitting your application.
+            </p> <br>
+            <form onsubmit="alert('Registration submitted successfully!'); return false;">
+                <fieldset>
+                    <legend><b>Personal Information</b></legend>
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name" required><br><br>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <label for="password">Create Password:</label><br>
+                    <input type="password" id="password" name="password" required><br><br>
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob"><br><br>
+                    <label>Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                    <br><br>
+                    <label for="address">Address:</label><br>
+                    <textarea id="address" name="address" rows="3" cols="35"></textarea>
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend><b>Academic Information</b></legend>
+                    <label for="course">Select Course:</label><br>
+                    <select id="course" name="course">
+                        <option value="">--Choose Course--</option>
+                        <option value="CSE">Computer Science Engineering</option>
+                        <option value="ECE">Electronics Engineering</option>
+                        <option value="ME">Mechanical Engineering</option>
+                        <option value="CE">Civil Engineering</option>
+                    </select>
+                    <br><br>
+                    <label>Choose Your Interests:</label><br>
+                    <input type="checkbox" id="coding" name="interest" value="Coding">
+                    <label for="coding">Coding</label><br>
+                    <input type="checkbox" id="sports" name="interest" value="Sports">
+                    <label for="sports">Sports</label><br>
+                    <input type="checkbox" id="music" name="interest" value="Music">
+                    <label for="music">Music</label><br>
+                    <input type="checkbox" id="reading" name="interest" value="Reading">
+                    <label for="reading">Reading</label>
+                    <br><br>
+                    <label for="previous">Previous Qualification:</label><br>
+                    <input type="text" id="previous" name="previous">
+                </fieldset>
+                <br>
+                <fieldset>
+                    <legend><b>Declaration</b></legend>
+                    <input type="checkbox" id="agree" name="agreement" required>
+                    <label for="agree">
+                        I confirm that the information provided is correct.
+                    </label>
+                </fieldset>
+                <br>
+                <center>
+                    <button type="submit">Submit Registration</button>
+                    <button type="reset">Clear Form</button>
+                </center>
+            </form>
+        </section>
+        <hr>
+        <section id="instructions">
+            <h3>Important Instructions</h3>
+            <ul>
+                <li>Enter your correct personal details and full name.</li>
+                <li>Provide a valid email address for future communication.</li>
+                <li>Create a strong password to keep your account secure.</li>
+                <li>Choose your preferred course and interests carefully.</li>
+                <li>Check all the information before submitting the form.</li>
+            </ul>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <center>
+            <p><i>Name: Pari Oberoi</i></p>
+            <p><i>Roll Number: 2610990902</i></p>
+        </center>
+    </footer>
+</body>
+</html>
